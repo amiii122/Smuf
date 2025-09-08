@@ -28,8 +28,8 @@ export default function Productdetil(){
         <div className="flex items-center justify-center gap-16 flex-wrap mt-12 ">
             {
                 filterdata.filter((product)=>product.inStock).map((product,index)=>(
-                    // <ProductCard key={index} product={product}/>
-                    <NewCard/>
+                    <ProductCard key={index} product={product}/>
+                    
                 ))
                
             }

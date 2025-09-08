@@ -19,7 +19,7 @@ export default function Aboutus() {
                  </p>
              </div>
              <div className="right w-[50vw] flex items-center justify-center p-5">
-               <img className="rounded  relative w-full " src={assets.team} alt=" teams" />
+               <img className="rounded  relative w-full " src={assets.team} alt="teams" />
             </div>
          </div>
          <div className="second"> 

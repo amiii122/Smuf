@@ -216,7 +216,7 @@ export const Memberdata=[
 },
 {
   Id:102,
-  image:"",
+  image:"null",
   name:'Jahanzeb Rehman',
   role:"Co-Founder",
   discrip:"Manage social media,customer engagement,and promotional compaigions in collaboration with student socittes "

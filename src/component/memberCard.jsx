@@ -20,7 +20,7 @@ export default function MemberCard({data}){
             )}
 
             <div className="relative z-10 bg-white p-4 h-full w-full rounded-[10px] flex flex-col items-center justify-center text-center ">
-                <img src={data.image} alt="" className="w-24 h-24 rounded-full shadow-md my-4" />
+                <img src={data.image} alt="member img" className="w-24 h-24 rounded-full shadow-md my-4" />
                 <h2 className="text-xl font-bold text-gray-800 mb-1">{data.name}</h2>
                 <p className="text-[14px] text-indigo-500 font-medium mb-4">{data.role}</p>
                 <p className="text-[12px] text-gray-500 mb-4 px-5">{data.discrip}</p>

@@ -59,9 +59,9 @@ export default function Navbar(){
                     !user? (<button  onClick={()=>{
                         setOpen(false)
                         setShowuserlogin(true)
-                    }}  type="button" class="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
+                    }}  type="button" className="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
                     Login
-                </button>):(<button onClick={logout} type="button" class="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
+                </button>):(<button onClick={logout} type="button" className="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
                     Logout
                 </button>)
                 }

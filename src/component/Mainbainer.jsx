@@ -11,7 +11,7 @@ export default function  Mainbainer(){
               <h2 className="fresh text-[9vw] sm:text-[9vw] lg:text-[7vw] xl:text-[5vw] ">Freshness</h2>
               <p className="bainer-cont  px-5  text-gray-300 text-[17px] sm:text-[3vw] xl:text-[2.1vw] ">  you can Trust, Savings you will love!</p>
                     
-                <button class="hidden xl:block mt-6 transition-all transform hover:scale-98 hover:translate-y-1 bg-yellow-500 text-white py-2 px-6 rounded-lg shadow-md hover:shadow-xl hover:bg-yellow-600 duration-300" onClick={()=>{
+                <button className="hidden xl:block mt-6 transition-all transform hover:scale-98 hover:translate-y-1 bg-yellow-500 text-white py-2 px-6 rounded-lg shadow-md hover:shadow-xl hover:bg-yellow-600 duration-300" onClick={()=>{
               navigate('/products')
            }}>shop now</button>
            

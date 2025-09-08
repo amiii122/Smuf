@@ -9,9 +9,9 @@ export default function FooterBiner(){
              <h1 className="text-2xl font-bold   text-[#25572a] ">Why we are the Best</h1> 
              <div className="flex flex-col items-start  pt-[12px]">
               {
-                features.map((items)=>(
+                features.map((items,index)=>(
 
-                 <div className="flex items-start justify-center gap-3 py-1 ">
+                 <div key={index} className="flex items-start justify-center gap-3 py-1 ">
                 <img className="w-6 h-7 rounded" src={items.icon} alt="" />
                 <div className="flex  flex-col">
                   <h1 className="text-sm font-bold capatalize">{items.title}</h1>
@@ -32,9 +32,9 @@ export default function FooterBiner(){
             <h1 className="text-2xl font-bold   text-[#25572a] ">Why we are the Best</h1>
             <div className="flex flex-col items-start  pt-[12px]">
               {
-                features.map((items)=>(
+                features.map((items,index)=>(
 
-                 <div className="flex items-center justify-center gap-3 py-2">
+                 <div key={index} className="flex items-center justify-center gap-3 py-2">
                 <img className="w-11 h-11 rounded" src={items.icon} alt="" />
                 <div className="flex  flex-col">
                   <h1 className="text-lg  font-bold capatalize">{items.title}</h1>
