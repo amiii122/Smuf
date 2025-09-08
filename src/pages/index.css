@@ -1,0 +1,164 @@
+
+ .main{
+    border-radius: 30px;
+    position: relative;
+    width: 100%;
+    background-color: rgb(252, 249, 249);
+   display: flex;
+   flex-direction: column;
+  
+ }
+
+
+.first,.second,.Third{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height:50vh;
+   
+}
+
+.first .left{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 40%;
+    height: 100%;
+    padding: 0 19px;
+}
+.first .right{
+    position: relative;
+   /* background-color: red; */
+    width: 40%;
+    height: 100%;
+    /* background-color: rgb(163, 118, 49); */
+}
+.second .left{
+
+     width: 40%;
+    height: 100%;
+}
+.second .right{
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+     padding: 0 19px;
+}
+.Third .left{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+    padding: 0 19px;
+
+}
+.Third .right{
+   
+    width: 40%;
+    height: 100%;
+    
+}
+.Fourth {
+   /* background-color: blueviolet; */
+   padding: 40px 0;
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+   gap: 32px;
+}
+
+.contactus{
+    position: relative;
+    width: 80vw;
+    height: 70vh;
+    background-color: rgb(236, 235, 234);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.contactus .child{
+    /* position: relative; */
+    width: 90%;
+    height: 90%;
+    /* background: #a52323; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contactus .top{
+ width: 100%;
+ height: 30%;
+ /* background-color: blueviolet; */
+}
+.contactus .butoom{
+    /* position: absolute; */
+    width: 100%;
+    height: 70%;
+    /* background-color: blue; */
+    
+
+}
+
+@media (370px <= width <= 670px){
+    .first,.second,.Third{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height:30vh;
+   
+    }
+    .first .left {
+        width: 60%;
+    }
+    .contactus{
+        height: 110vh;
+    }
+    .child h1{
+        font-size: x-large;
+        font-weight: bold;
+    }
+
+}
+@media (500px <= width <= 1000px){
+
+    .second .left{
+    width: 30%;
+    height: 100%;
+
+}
+.first .right{
+    position: relative;
+    width: 37%;
+    height: 100%;
+    /* background-color: rgb(163, 118, 49); */
+}
+.contactus{
+        height: 120vh;
+    }
+}
+@media (1001px<= width <= 1500px){
+
+.first .right{
+    position: relative;
+    width: 37%;
+    height: 100%;
+    
+}
+.second .right,.Third .left{    
+    width: 47%;
+    height: 100%;
+}
+.second .left{
+     position: relative;
+    width: 37%;
+    height: 100%;
+}
+
+}
