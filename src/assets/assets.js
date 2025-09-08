@@ -93,7 +93,7 @@ import mainbnr from './binnermain.png'
 import Rolls from './Rolls.png'
 import Pizzas from './pizzas.png'
 import burgers from './burgers.png'
-import Chai from './Chai.png'
+
 import team from './team.jpeg'
 import mission from './mission.jpeg'
 import vission from './vison.jpeg'
@@ -113,7 +113,7 @@ import minha from './minha.png'
 import Amir from './amir.png'
 import Phonebnr from './bnrfirst.jpeg'
 import rating from './R.png'
-
+import Chaisample from './Chai.png'
 
 
 export const assets = {
@@ -200,7 +200,7 @@ export const categories = [
   {
     text: "Chai ",
     path: "chai",
-    image: Chai ,
+    image:  Chaisample,
     bgColor: "#F1E3F9",
   },
 ];
