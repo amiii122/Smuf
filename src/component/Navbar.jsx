@@ -5,8 +5,7 @@ import{assets} from  '../assets/assets'
  
 export default function Navbar(){
 
-
-    const [open, setOpen] =useState(false)
+    const [open, setOpen] =useState(false)  
     const{user,setuser,setShowuserlogin ,navigate,getcardcount,gettotalcost,searchqure,setsearchqure}=useAppContext()
    
     useEffect(()=>{
@@ -21,7 +20,11 @@ export default function Navbar(){
         setuser(null)
         navigate('/')
     }
+
+
     return<>
+
+     
           <nav className="flex items-center justify-between px-6 md:px-16  lg:px-24 xl:px-32 py-4 border-b border-gray-300 bg-white relative transition-all">
 
             <a href="/">
@@ -33,14 +36,14 @@ export default function Navbar(){
             </a>
 
             {/* Desktop Menu */}
-            <div className="hidden sm:flex items-center gap-8 font-normal text-[2vw] lg:text-[1.3vw] xl:text-[1vw] ">
+            <div className="hidden sm:flex items-center gap-8 font-normal text-[2vw] lg:text-[1.3vw] xl:text-[1vw] cursor-pointer">
                <NavLink  to='/'>Home</NavLink>
                 <NavLink to='/About'>About us</NavLink>
                 <NavLink to='/products'>All Products</NavLink>
                  <NavLink to='/contactus'>Contact us</NavLink>
                
     
-
+                           
                 <div className="hidden lg:flex items-center text-sm gap-1 border border-gray-300 px-1 xl:px-3 rounded-full">
                     <input onChange={(e)=>setsearchqure(e.target.value)} className="py-1.5 w-full bg-transparent outline-none placeholder-gray-500" type="text" placeholder="Search products" />
                    
@@ -59,9 +62,9 @@ export default function Navbar(){
                     !user? (<button  onClick={()=>{
                         setOpen(false)
                         setShowuserlogin(true)
-                    }}  type="button" className="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
+                    }}  type="button" className="px-6 cursor-pointer py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
                     Login
-                </button>):(<button onClick={logout} type="button" className="px-6 py-2 active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
+                </button>):(<button onClick={logout} type="button" className="px-6 py-2 cursor-pointer active:scale-95 transition bg-blue-500 rounded text-white shadow-lg shadow-blue-500/30 text-sm font-medium">
                     Logout
                 </button>)
                 }

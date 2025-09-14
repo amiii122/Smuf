@@ -119,7 +119,7 @@ useEffect(()=>{
                         <span>Price</span><span>Rs {gettotalcost()}</span>
                     </p>
                     <p className="flex justify-between">
-                        <span>Shipping Fee</span><span className="text-green-600">Free</span>
+                        <span>Delivery charges</span><span className="text-green-600">Rs 70</span>
                     </p>
                     <p className="flex justify-between">
                         <span>Tax (2%)</span><span>Rs {gettotalcost()*2/100}</span>

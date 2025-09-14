@@ -105,7 +105,7 @@
 
 }
 
-@media (370px <= width <= 670px){
+@media (350px <= width <= 670px){
     .first,.second,.Third{
     display: flex;
     align-items: center;

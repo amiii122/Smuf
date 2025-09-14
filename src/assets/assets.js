@@ -27,8 +27,8 @@ import main_banner_bg_sm from "./biner.png";
 import bottom_banner_image from "./bottom_banner_image.png";
 import bottom_banner_image_sm from "./bottom_banner_image_sm.png";
 import add_address_iamge from "./add_address_image.svg";
-import organic_vegitable_image from "./organic_vegitable_image.png";
-import fresh_fruits_image from "./fresh_fruits_image.png";
+// import organic_vegitable_image from "./organic_vegitable_image.png";
+// import fresh_fruits_image from "./fresh_fruits_image.png";
 import bottles_image from "./bottles_image.png";
 import maggi_image from "./maggi_image.png";
 import dairy_product_image from "./dairy_product_image.png";
@@ -72,7 +72,7 @@ import quinoa_image from "./quinoa_image.png";
 import brown_rice_image from "./brown_rice_image.png";
 import barley_image from "./barley_image.png";
 import mango_flivor  from "./mango1.webp"
-import strabery from './srawbrey.jpg'
+import strabery from './srawbrey.png'
 import banana_mango from './banana_mango.webp'
 import fruit_chart from './creamy-fruit.jpeg'
 import saindwhich from './fruitsandwhich.png'
@@ -114,6 +114,7 @@ import Amir from './amir.png'
 import Phonebnr from './bnrfirst.jpeg'
 import rating from './R.png'
 import Chaisample from './Chai.png'
+import creamychart from './creamyfruitchart.png'
 
 
 export const assets = {
@@ -225,14 +226,14 @@ export const Memberdata=[
 {
   Id:103,
   image:mahanoor,
-  name:'Mahanoor Aman',
+  name:'Mahnoor Aman',
   role:"content writer",
   discrip:"Creates engaging content, product description and promotional posts  while maintaining brand tone. "
 
 },
 {
   Id:104,
-  image:minha,
+  image:mahanoor,
   name:'Minha Bibi',
   role:"Graphic designer",
   discrip:"Design menues,posters,and social media creatives ensuring consistent branding and visual identity"
@@ -310,7 +311,7 @@ export const SmufData=[
     price: 200,
     offerPrice: 170,
     color:"#af7b53",
-    image: [fruit_chart],
+    image: [creamychart],
     shortdesc:"Tropical mango,tany passion fruit",
     description: [
       "Juicy mixed fruits",
@@ -323,8 +324,8 @@ export const SmufData=[
   },
   {
     _id: "1005",
-    name: "Fruit Sandwhich",
-    category: "Sandwhich",
+    name: "Fruit Sandwich ",
+    category: "Sandwich ",
     price: 190,
     offerPrice: 160,
     image: [saindwhich,saindwhich,saindwhich,saindwhich,saindwhich],
@@ -340,7 +341,7 @@ export const SmufData=[
   },
   {
     _id: "1006",
-    name: "pharata roll",
+    name: "paratha roll",
     category: "roll",
     price: 200,
     offerPrice: 180,
@@ -388,7 +389,7 @@ export const SmufData=[
   },
     {
     _id: "1009",
-    name: "Dooth pathi ",
+    name: "Doodh patti",
     category: "chai",
    price: 170,
     offerPrice: 150,

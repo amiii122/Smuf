@@ -21,8 +21,8 @@ export default function MemberCard({data}){
 
             <div className="relative z-10 bg-white p-4 h-full w-full rounded-[10px] flex flex-col items-center justify-center text-center ">
                 <img src={data.image} alt="member img" className="w-24 h-24 rounded-full shadow-md my-4" />
-                <h2 className="text-xl font-bold text-gray-800 mb-1">{data.name}</h2>
-                <p className="text-[14px] text-indigo-500 font-medium mb-4">{data.role}</p>
+                <h2 className="text-xl font-bold text-gray-800 mb-1 capitalize">{data.name}</h2>
+                <p className="text-[14px] text-indigo-500 font-medium mb-4 capitalize">{data.role}</p>
                 <p className="text-[12px] text-gray-500 mb-4 px-5">{data.discrip}</p>
                 {/* <div className="flex space-x-4 mb-4 text-xl text-indigo-600">
                     <a href="#" target="_blank" className='hover:-translate-y-0.5 transition'>

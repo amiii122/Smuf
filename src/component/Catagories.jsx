@@ -6,7 +6,7 @@ export default function Cataragore(){
     
     return (
         <div className="mt-16">
-            <p className="text-2xl md-text-3xl font-medium ">Catagories</p>
+            <p className="text-2xl md-text-3xl font-medium ">Categories</p>
             <div className="catagory">
               {categories.map((item,index)=>(
 
