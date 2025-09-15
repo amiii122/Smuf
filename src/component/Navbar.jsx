@@ -77,7 +77,7 @@ export default function Navbar(){
                     <img src={assets.nav_cart_icon} alt="card" />
                     
                   
-                    <button className="absolute -top-2 -right-3 text-xs text-gray-700 bg-gray-200 hover:bg-gray-300  w-[18px] h-[18px] rounded-full">{getcardcount()}</button>
+                    <button className="absolute -top-2 -right-3 text-xs text-white bg-indigo-500 hover:bg-gray-300  w-[18px] h-[18px] rounded-full">{getcardcount()}</button>
                 </div>
                  <button onClick={() => open ? setOpen(false) : setOpen(true)} aria-label="Menu" className="sm:hidden">
 

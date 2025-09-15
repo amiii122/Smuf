@@ -109,15 +109,23 @@ import peechlemon from './peechlemon.png'
 import chairrypasiion from './cheirrypassion.png'
 import imama from './imama.jpg'
 import mahanoor from './maha.png'
-import minha from './minha.png'
 import Amir from './amir.png'
-import Phonebnr from './bnrfirst.jpeg'
+import Phonebnr from './bnrfirst.png'
 import rating from './R.png'
 import Chaisample from './Chai.png'
 import creamychart from './creamyfruitchart.png'
+import jahanzeb from  './jahanzeb.jpeg'
+import facebook from  './facebook.png'
+import instagram from  './insta.png'
+import tiktok from  './tiktok.png'
+
+
 
 
 export const assets = {
+  tiktok,
+  instagram,
+  facebook,
   rating,
   peechlemon,
   Phonebnr,
@@ -212,15 +220,15 @@ export const Memberdata=[
   image:imama,
   name:'Imama Zafar',
   role:"Founder & CEO",
-  discrip:"Lead the cafe vision, strategy, and operation macking key decisions on menu pricing and partnerships"
+  discrip:"Lead the cafe vision, strategy, and operation making key decisions on menu pricing and partnerships"
 
 },
 {
   Id:102,
-  image:"null",
+  image:jahanzeb,
   name:'Jahanzeb Rehman',
   role:"Co-Founder",
-  discrip:"Manage social media,customer engagement,and promotional compaigions in collaboration with student socittes "
+  discrip:"Manage social media,customer engagement,and promotional compaign in collaboration with student societies "
 
 },
 {
@@ -244,7 +252,7 @@ export const Memberdata=[
   image:Amir,
   name:'Muhammad Amir',
   role:"web developer",
-  discrip:"Maintain and update the website,enhance e-commerce feactures ,and ensure a smooth online experience"
+  discrip:"Maintain and update the website,Enhance E-Commerce feactures ,and ensure a smooth online experience"
 
 },
 ]
@@ -306,7 +314,7 @@ export const SmufData=[
   },
   {
     _id: "1004",
-    name: "Creamy Fruit chart",
+    name: "Creamy Fruit chaat",
     category: "chaats",
     price: 200,
     offerPrice: 170,
@@ -437,7 +445,7 @@ export const SmufData=[
   },
    {
     _id: "1012",
-    name: "blue legon",
+    name: "blue lagoon",
     category: "slushes",
     price: 170,
     offerPrice: 150,
@@ -469,7 +477,7 @@ export const SmufData=[
   },
    {
     _id: "1014",
-    name: "cherry passion ",
+    name: "Peach lemonade",
     category: "slushes",
     price: 170,
     offerPrice: 150,
@@ -1052,11 +1060,6 @@ export const features = [
     icon: coin,
     title: "Affordable Prices",
     description: "Quality groceries at unbeatable prices.",
-  },
-  {
-    icon: trust,
-    title: "Trusted by Thousands",
-    description: "Loved by 10,000+ happy customers.",
   },
 ];
 

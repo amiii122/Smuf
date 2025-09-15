@@ -13,8 +13,8 @@ export default function Aboutus() {
        <div className="main mt-10 gap-4 md:gap-[65px] ">
          <div className="first ">
               <div className="left">
-                <h1 className="text-black-100  text-md sm:text-lg pb-2 bold  font-bold md:text-xl ">About US</h1>
-                 <p className="text-gray-700 my-1 text-[11px] sm:text-[13px] md:text-[15px] "><span className="font-bold">Smuf Cafe</span> is a student-led startup at KUST, serving mood-based food and drinks from our 
+                <h1 className="text-black-100  text-md sm:text-lg pb-2 bold  font-bold md:text-xl ">About Us</h1>
+                 <p className="text-gray-700 my-1 text-[11px] sm:text-[13px] md:text-[15px] "><span className="font-bold">SMUF Cafe</span> is a student-led startup at KUST, serving mood-based food and drinks from our 
                      cart. From cozy comfort to energizing flavors, we deliver fresh, seasonal treats and moments right to your doorstep. 
                  </p>
              </div>
@@ -29,7 +29,7 @@ export default function Aboutus() {
              <div className="right ">
                <h1 className="text-black-100 text-sm sm:text-lg pb-2   font-bold md:text-xl  ">Our Mission</h1>
                  <p className="text-gray-700 text-sm text-[11px] sm:text-[13px] md:text-[15px]">We ship the seasons and the moments, delivering fresh, flavorful experience every time. 
-                          <span className="cpatilaze font-bold">Smuf café</span> brings the freshness of every season and the joy of every moment to customers. Each order is carefully made to deliver a consistent flavor and memorable experience.  
+                          <span className="cpatilaze font-bold">SMUF café</span> brings the freshness of every season and the joy of every moment to customers. Each order is carefully made to deliver a consistent flavor and memorable experience.  
                  </p>
              
             </div>

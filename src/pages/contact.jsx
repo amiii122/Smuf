@@ -1,3 +1,4 @@
+import { assets } from "../assets/assets";
 import "./index.css"
 export default function ContactUs(){
 
@@ -34,11 +35,11 @@ return (
                   <p className="text-[10px]">+92 317 1942151</p>
                   <p className="text-[10px]">smufcafe@gmail.com</p>
                 </div>
-                <div>
+                <div className="flex items-center gap-3">
 
-                    {/* <a href=""> <img src="" alt="" /> </a>
-                    <a href=""> <img src="" alt="" /> </a>
-                    <a href=""> <img src="" alt="" /> </a> */}
+                    <a href="https://www.facebook.com/share/161aGSU7ed/"> <img className="w-7 h-7" src={assets.facebook} alt="" /> </a>
+                    <a href="https://www.facebook.com/share/161aGSU7ed/"> <img className="w-7 h-7" src={assets.instagram} alt="" /> </a>
+                    <a href="https://www.tiktok.com/@smuf.cafe?_t=ZS-8z2IYRPYeaS&_r=1"> <img className="w-7 h-7" src={assets.tiktok} alt="" /> </a>
                  
                 </div>
             </div>
